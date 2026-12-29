@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install and help</title>
+<meta name="claude:search" content="Install and help page for IB Guide, a free IB study app: four install steps for Windows and Mac, how to use one profile on two computers through a synced folder, and frequently asked questions. Blue and white site with numbered steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="page-head band"><div class="wrap"><h1>Install and help</h1><p>Two minutes to set up. Nothing to sign up for online.</p></div></header>
+
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Install</h2>
+      <ol class="steps">
+        <li><div><b>Download</b> the zip for your computer from the <a href="download.html">download page</a>.</div></li>
+        <li><div><b>Unzip</b> IB Guide somewhere you keep things.</div></li>
+        <li><div><b>Start it.</b> Windows: double-click <code>Start IB Guide.bat</code>. Mac: right-click <code>Start IB Guide.command</code> and choose Open. After the first time, use the IB Guide icon on your Desktop.</div></li>
+        <li><div><b>Create your profile</b>, choose your subjects and levels, and set your target points.</div></li>
+      </ol>
+    </div>
+    <div>
+      <h2>One profile, home and school</h2>
+      <ol class="steps">
+        <li><div>Install <b>Google Drive for desktop</b> and sign in to it. In IB Guide, open <b>Profile</b> and choose <b>Keep this profile in Google Drive</b>. Your work is copied to a folder in your own Drive.</div></li>
+        <li><div>On your other computer (a school laptop, say), install Google Drive for desktop with the same account, then IB Guide. On the sign-in screen, open <b>I already use IB Guide on another computer</b> and type your profile name exactly as it is on the first one. This works between Windows and Mac.</div></li>
+        <li><div>Changes go both ways every couple of minutes. If both computers edit the same thing, the newest edit wins. IB Guide can only see the files it created in your Drive, nothing else.</div></li>
+      </ol>
+      <p>No Google account? Use <b>Profile → Use on other computers</b> with any folder that syncs (OneDrive, iCloud Drive or a USB stick).</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sky">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div id="faqs"></div>
+  </div>
+</section>
+<script src="links.js"></script>
+<script src="site.js"></script>
+<script>
+{
+  const FAQ = [
+    ['Is it free?', 'Yes. No subscription and nothing to sign up for online.'],
+    ['Does it need the internet?', 'Not for studying. Only the optional extras use it: Google Calendar sync and video links.'],
+    ['The Mac says it "could not verify" the app.', 'IB Guide is a free app that is not registered with Apple. Right-click Start IB Guide.command and choose Open, or allow it in System Settings → Privacy & Security → Open Anyway. You only do this once.'],
+    ['Can my brother or friend use it on the same laptop?', 'Yes. Each person creates their own profile when the app opens, with an optional password.'],
+    ['I forgot my password.', 'There is no reset, because nothing is stored online. Your files are still in the app\'s data folder, but that profile cannot be opened. If it syncs to another computer where you are still signed in, change the password there.'],
+    ['Where is my work saved?', 'In the data folder inside IB Guide on your computer, and in your sync folder if you turn sync on. Nothing is sent to us.'],
+    ['Is it official?', 'No. It is an independent student project, not connected to the International Baccalaureate Organization.'],
+  ];
+  document.getElementById('faqs').innerHTML = FAQ.map(([q, a]) => '<details><summary>' + q + '</summary><p>' + a + '</p></details>').join('');
+}
+</script>
+</body>
+</html>
