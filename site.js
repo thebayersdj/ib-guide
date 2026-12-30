@@ -9,14 +9,14 @@
 
   const foot = document.createElement('footer'); foot.className = 'band';
   foot.innerHTML = '<div class="wrap"><p><b>IB Guide</b> is a free, independent student project. It is not affiliated with, endorsed by or connected to the International Baccalaureate Organization. "IB" and "International Baccalaureate" are trademarks of the International Baccalaureate Organization.</p>' +
-    '<p>Difficulty levels marked "estimated" are worked out by the app, not by examiners. Statistics on this site are from the IB\'s published May 2025 results.</p>' +
+    '<p>Difficulty levels marked "estimated" are worked out by the app, not by examiners. The global average is from the IB\'s published May 2025 results. University offers differ by course: check the course page.</p>' +
     '<p>' + PAGES.map(([h, t]) => '<a href="' + h + '">' + t + '</a>').join(' · ') + '</p></div>';
   document.body.appendChild(foot);
 
   const L = window.IBG_LINKS || {};
   const DLS = [
-    ['windows', 'Windows', 'About 24 MB', 'Windows 10 or 11. Everything it needs is included.'],
-    ['mac', 'Mac', 'About 8 MB', 'macOS on Intel or Apple silicon. Uses Python 3.10 or newer; the app walks you through installing it if needed.'],
+    ['windows', 'Windows', 'About 25 MB', 'Windows 10 or 11. Everything it needs is included.'],
+    ['mac', 'Mac', 'About 8 MB', 'macOS on Intel or Apple silicon. Uses Python 3.10 or newer. If yours is older, IB Guide opens the download page; installing it needs the Mac\'s administrator password.'],
     ['pack', 'Question pack', 'About 570 MB', 'Optional. Unzip it into the IB Guide folder to fill the question bank.'],
   ];
   document.querySelectorAll('[data-downloads]').forEach(el => {

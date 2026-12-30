@@ -12,7 +12,7 @@
 </head>
 <body>
 <header class="page-head band">
-  <div class="wrap"><h1>What IB Guide does</h1><p>Practice, coursework, planning and applications in one place, all working offline on your own computer.</p></div>
+  <div class="wrap"><h1>What IB Guide does</h1><p>Practice, coursework, planning and applications in one place, on your own computer. Nearly all of it works offline.</p></div>
 </header>
 <section class="band"><div class="wrap"><h2>Practise</h2><div class="grid" data-group="practise"></div></div></section>
 <section class="band sky"><div class="wrap"><h2>Coursework</h2><div class="grid" data-group="coursework"></div></div></section>
@@ -26,12 +26,14 @@
   const icon = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
   const I = { list: '<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>', clock: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', steps: '<path d="M4 20h4v-6H4zM10 20h4V9h-4zM16 20h4V4h-4z"/>', play: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>', target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>', check: '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/>', cam: '<rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l2-3h4l2 3"/>', pulse: '<path d="M3 12h4l3-8 4 16 3-8h4"/>', cap: '<path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.5 2.5 3 5 3s5-1.5 5-3V9"/>', cal: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>', doc: '<path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h6"/>', talk: '<path d="M4 5h16v11H9l-5 4z"/>' };
   const F = {
-    practise: [['list', 'Question bank by topic', 'Filter by subject, level, syllabus topic and difficulty (foundation, application, challenge). A small original set is included, and you can add papers you already have.'],
+    practise: [['list', 'Question bank by topic', 'Filter by subject, level, syllabus topic and difficulty (foundation, application, challenge). A small original set is included for the main subjects, and you can add papers you already have.'],
       ['clock', 'Timed papers', 'Add a paper you have and sit it against the clock in a split view. Write with a stylus or keyboard and mark yourself against the markscheme.'],
-      ['steps', 'Concept builders', 'New maths topics in four steps from the basic idea to exam level, with a hint and a full answer at each step.'],
-      ['play', 'Find a video', 'Every question links to video explanations of its syllabus topic.'],
+      ['steps', 'Concept builders', 'New Maths AA HL topics in four steps from the basic idea to exam level, with a hint and a full answer at each step.'],
+      ['talk', 'French and Spanish', 'Read a sentence in English and type it in French or Spanish. The ones you find hard come back sooner.'],
+      ['play', 'Find a video', 'Questions link to a YouTube search for their syllabus topic.'],
       ['target', 'Science Paper 1A guide', 'The multiple-choice patterns that come up every session in Chemistry and Physics, the classic traps, and a drill plan.']],
-    coursework: [['check', 'Criteria self-check', 'Your IAs, Extended Essay and TOK essay broken into plain-language checks per criterion, with a rough mark and the next thing to fix.'],
+    coursework: [['doc', 'English A marker', 'Feedback on Paper 1, Paper 2, the oral and the HL essay, quoting your own lines, with a likely range of marks. It works by fixed rules on your computer, not AI, so trust the comments more than the number.'],
+      ['check', 'Criteria self-check', 'Your IAs, Extended Essay and TOK essay broken into plain-language checks per criterion, with a rough mark and the next thing to fix.'],
       ['cam', 'Mistake notebook', 'Photograph marked work, or send photos from your phone with a QR code. The app crops what you lost marks on and asks why.'],
       ['cal', 'Deadlines that sync', 'Coursework milestones and study blocks can go into your Google Calendar, with reminders.']],
     plan: [['pulse', 'Pacing that fits your energy', 'Log your energy and Today\'s pace suggests how many study blocks to do and when to rest. A Sunday review shows the pattern.'],
