@@ -36,11 +36,13 @@
       ['check', 'Criteria self-check', 'Your IAs, Extended Essay and TOK essay broken into plain-language checks per criterion, with a rough mark and the next thing to fix.'],
       ['cam', 'Mistake notebook', 'Photograph marked work, or send photos from your phone with a QR code. The app crops what you lost marks on and asks why.'],
       ['cal', 'Deadlines that sync', 'Coursework milestones and study blocks can go into your Google Calendar, with reminders.']],
-    plan: [['pulse', 'Pacing that fits your energy', 'Log your energy and Today\'s pace suggests how many study blocks to do and when to rest. A Sunday review shows the pattern.'],
+    plan: [['clock', 'Honest study time', 'The app counts how long it was open and how long you were really using it, so three hours with your phone out does not look like three hours of work.'],
+      ['pulse', 'Pacing that fits your energy', 'Log your energy and Today\'s pace suggests how many study blocks to do and when to rest. A Sunday review shows the pattern.'],
       ['cap', 'Lesson mode', 'Two minutes before class, notes during, five minutes after from memory, and two flashcards.'],
       ['cal', 'School timetable', 'Import your timetable once and lessons repeat every week, holidays skipped.']],
-    apply: [['doc', 'Guides and drafting space', 'UCAS personal statement, Oxford admissions tests, the Common App essay and US supplements, with character counters.'],
-      ['talk', 'Interview practice', 'Oxford-style unseen material with a 10-minute timer and the tutor\'s follow-up questions.']],
+    apply: [['doc', 'Guides and drafting space', 'UCAS personal statement, UK admissions tests, the Common App essay and US supplements, with character counters.'],
+      ['clock', 'TMUA and TARA practice', 'Timed answer sheets for the official TMUA papers, short practice questions, and TARA writing. Turn them on in Settings if your course needs them.'],
+      ['talk', 'Interview practice', 'A voice asks a question in your subject and pushes back on your answer. Fifteen subjects, from Biology to Law. Turn it on in Settings.']],
   };
   document.querySelectorAll('[data-group]').forEach(g => { g.innerHTML = F[g.dataset.group].map(([i, t, d]) => '<div class="f"><h3>' + icon(I[i]) + t + '</h3><p>' + d + '</p></div>').join(''); });
 }
