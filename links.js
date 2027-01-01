@@ -4,5 +4,5 @@ window.IBG_LINKS = {
   windows: 'https://github.com/thebayersdj/ib-guide/releases/latest/download/IB-Guide-Windows.zip',
   mac: 'https://github.com/thebayersdj/ib-guide/releases/latest/download/IB-Guide-Mac.zip',
   pack: '',
-  version: '31 December 2026',
+  version: '1 January 2027',
 };
